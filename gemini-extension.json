@@ -1,0 +1,10 @@
+{
+  "name": "aemon-video-transcripts",
+  "version": "1.0.0",
+  "description": "Timestamped transcripts of TikTok, YouTube, X and Facebook videos and podcasts through Aemon's Apify Actors, paid on your own Apify account. Agent skill plus the hosted Apify MCP server (OAuth sign-in).",
+  "mcpServers": {
+    "aemon-transcripts": {
+      "httpUrl": "https://mcp.apify.com?tools=aemon/video-to-text-for-ai,aemon/tiktok-transcript-scraper,aemon/youtube-transcript-scraper,aemon/podcast-audio-to-text"
+    }
+  }
+}
