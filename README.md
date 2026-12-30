@@ -30,6 +30,8 @@ Claude Code reads skills from a folder per skill:
 - for all your projects: copy `skills/aemon-video-transcripts` to `~/.claude/skills/aemon-video-transcripts`
 - for one project: copy it to `.claude/skills/aemon-video-transcripts` in that project
 
+Or install it with the open skills CLI: `npx skills add aemon-cz/video-transcripts-skill`
+
 Other agents that read `SKILL.md` folders can use the same folder. Then connect the Apify MCP server, signing
 in with OAuth when your client opens the browser:
 
