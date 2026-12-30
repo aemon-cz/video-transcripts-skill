@@ -1,0 +1,27 @@
+{
+  "name": "aemon-transcripts",
+  "description": "Aemon's agent skill for video and podcast transcripts through Apify Actors",
+  "owner": {
+    "name": "Aemon",
+    "url": "https://github.com/aemon-cz"
+  },
+  "plugins": [
+    {
+      "name": "aemon-video-transcripts",
+      "source": "./",
+      "description": "Turn TikTok, YouTube, X, Facebook and podcast links into timestamped transcripts with Aemon's paid Apify Actors, run on your own Apify account with small item limits, or a hard dollar cap when run through the Apify API.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Aemon"
+      },
+      "tags": ["transcripts", "speech-to-text", "youtube", "tiktok", "podcast", "apify", "mcp"],
+      "category": "productivity",
+      "mcpServers": {
+        "aemon-transcripts": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=aemon/video-to-text-for-ai,aemon/tiktok-transcript-scraper,aemon/youtube-transcript-scraper,aemon/podcast-audio-to-text"
+        }
+      }
+    }
+  ]
+}
